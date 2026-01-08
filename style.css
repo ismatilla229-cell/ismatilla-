@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+        list-style: none;
+}
+
+/* BODY */
+body {
+    background: url(https://img.redbull.com/images/c_limit,w_1500,h_1000/f_auto,q_auto/redbullcom/2017/08/22/c54ac74a-74b5-43b5-9352-5041fdc50766/pubg-title.jpg.jpg)no-repeat center/cover;
+    height: 100svh;
+
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+/* MENU */
+.aaa{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    margin: auto;
+    gap: 260px;
+    font-size: 25px;
+
+}
+
+.box li {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.box1 { color: yellow;
+} 
+.box2 { color: yellow;
+    transition: 0.9s;
+
+}
+.box3 { color: yellow; }
+.box4 { color: yellow; }
+
+/* PLAYERUNKNOWN'S */
+.vbv {
+    width: 420px;
+    margin: 180px auto 20px;
+    padding: 12px;
+    text-align: center;
+    background: linear-gradient(90deg, #7CFC00, #FFD700, #FF4500);
+    color: #000;
+    border: 3px solid #000;
+    font-weight: bold;
+    margin-top: 450px;
+}
+
+/* BATTLEGROUNDS */
+h1 {
+    text-align: center;
+    font-family: "Nosifer", cursive;
+    font-size: 80px;
+    color: yellow;
+    text-shadow: 4px 4px 10px black;
+}
+  .box2:hover{
+    color: red;
+  }
